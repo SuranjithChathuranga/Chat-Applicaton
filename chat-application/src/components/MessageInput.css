@@ -1,0 +1,84 @@
+.message-input-container {
+  padding: 16px 24px;
+  background: rgba(19, 26, 42, 0.8);
+  border-top: 1px solid var(--border-color);
+  backdrop-filter: blur(10px);
+}
+
+.message-form {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  padding: 6px 16px;
+  transition: border-color var(--transition-speed);
+}
+.message-form:focus-within {
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.message-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 12px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+}
+.message-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.attachment-btn, .emoji-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: all var(--transition-speed);
+}
+.attachment-btn:hover, .emoji-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.1);
+}
+.attachment-btn svg, .emoji-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.send-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: not-allowed;
+  border-radius: 50%;
+  transition: all var(--transition-speed);
+  margin-left: 8px;
+}
+.send-btn.active {
+  background: var(--accent-color);
+  color: white;
+  cursor: pointer;
+}
+.send-btn.active:hover {
+  background: var(--accent-color-hover);
+  transform: scale(1.05);
+}
+.send-btn svg {
+  width: 20px;
+  height: 20px;
+  transform: translateX(-1px) translateY(1px);
+}
